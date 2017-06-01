@@ -1,6 +1,9 @@
-After you have downloaded and installed your alignment tool, genome fasta files, and paired GTF file, you're ready to create an index to align reads to.
+
 
 # STAR:
+
+## Index:
+After you have downloaded and installed STAR, downloaded and combined the genome fasta files, and downloaded and gunzipped the paired GTF file, you're ready to create an index to align reads to.
 
     cd ~
     mkdir star-index
