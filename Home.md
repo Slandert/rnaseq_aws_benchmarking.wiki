@@ -10,8 +10,8 @@ This tutorial is a roadmap to launching a simple benchmarking instance that can 
 ##    1.  [Introduction and Resources](https://github.com/Slandert/rnaseq_aws_benchmarking/wiki/Introduction-and-Resources)
 ##    2.  Preparing an EC2 Instance
         i.  Launching the Instance
-       ii.  [Reference Genome](https://github.com/Slandert/rnaseq_aws_benchmarking/wiki/Reference-Genome-and-Annotation)
-      iii.  [Data for Benchmarking](https://github.com/Slandert/rnaseq_aws_benchmarking/wiki/Data-for-Benchmarking)
+[Reference Genome](https://github.com/Slandert/rnaseq_aws_benchmarking/wiki/Reference-Genome-and-Annotation)
+[Data for Benchmarking](https://github.com/Slandert/rnaseq_aws_benchmarking/wiki/Data-for-Benchmarking)
 [Common Alignment Tools](https://github.com/Slandert/rnaseq_aws_benchmarking/wiki/Common-Alignment-Tools)
    ## 3.  [Running the Alignment](https://github.com/Slandert/rnaseq_aws_benchmarking/wiki/Running-the-Alignment)
    ## 4.  Comparing the Output
