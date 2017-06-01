@@ -8,8 +8,8 @@ This tutorial is a roadmap to launching a simple benchmarking instance that can 
 
 # Table of Contents
 ##    1.  Introduction and Resources
-   ## 2.  Preparing an EC2 Instance
-    ###       i.  Launching the Instance
+##    2.  Preparing an EC2 Instance
+###       i.  Launching the Instance
      ### ii.  Reference Genome
     ### iii.  Data for Benchmarking
     ###  iv.  Common Alignment Tools
