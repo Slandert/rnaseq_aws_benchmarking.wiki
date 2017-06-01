@@ -1,4 +1,4 @@
-**Informatics for RNA-seq: A web resource for analysis on the cloud** ([Informatics for RNA-seq: A web resource for analysis on the cloud](https://github.com/griffithlab/rnaseq_tutorial/wiki))
+[Informatics for RNA-seq: A web resource for analysis on the cloud](https://github.com/griffithlab/rnaseq_tutorial/wiki)
 
    A detailed tutorial for setting up an AWS account and running common RNA-seq analyses.
 
