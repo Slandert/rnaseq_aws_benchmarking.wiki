@@ -8,10 +8,10 @@ After you have downloaded and installed your alignment tool, genome fasta files,
     STAR --runThreadN 8 --runMode genomeGenerate --genomeDir star-index/ --genomeFastaFiles genome/GRCh38_r88.all.fa /       
     --sjdbGTFfile gtf/Homo_sapiens.GRCh38.88.gtf.gz --sjdbOverhang 100
 
-Parameters:
---runThreadN : number of threads to use
---runMode : genomeGenerate is the index generation mode
---genomeDir: output directory.  Dobin recommends that this be empty.
---genomeFastaFiles: directory of the combined .fa file created earlier.
---sjdbGTFfile: address of the matching, gunzipped gtf file
---sjdbOverhang: The maximum acceptable overhang for spliced reads.
+Parameters:  
+--runThreadN : number of threads to use.  
+--runMode : genomeGenerate is the index generation mode.  
+--genomeDir: output directory.  Dobin recommends that this be empty.  
+--genomeFastaFiles: directory of the combined .fa file created earlier.  
+--sjdbGTFfile: address of the matching, gunzipped gtf file  
+--sjdbOverhang: The maximum acceptable overhang for spliced reads.  
