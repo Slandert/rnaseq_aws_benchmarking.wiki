@@ -6,8 +6,8 @@ A benchmark for RNA-seq quantification pipelines (https://genomebiology.biomedce
 
 What the FPKM? A review of RNA-Seq expression units (https://haroldpimentel.wordpress.com/2014/05/08/what-the-fpkm-a-review-rna-seq-expression-units/)
 
-Concise explanation for the differences in using as units counts, FPKM/RPKM, and TPM.
+     Concise explanation for the differences in using as units counts, FPKM/RPKM, and TPM.
 
 MCB112: Biological Data Analysis (Fall 2016) Class I (http://mcb112.org/w01/w01-lecture.html)
 
-Interesting stats for RNA biology and sequencing.
+     Interesting stats for RNA biology and sequencing.
