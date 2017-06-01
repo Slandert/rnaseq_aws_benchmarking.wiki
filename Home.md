@@ -19,8 +19,8 @@ This tutorial is a roadmap to launching a simple benchmarking instance that can 
 
 ## What you will need:
 
--An AWS account
+An AWS account
 
--An SSH client such as PuTTY: https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+[An SSH client such as PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
--An FTP client such as WinSCP (optional but useful): https://winscp.net/eng/download.php
+[An FTP client such as WinSCP](https://winscp.net/eng/download.php) (optional but useful)
