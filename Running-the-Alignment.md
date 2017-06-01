@@ -21,3 +21,24 @@ Parameters:
 
 This command took 2 hours for my instance to run.  Delightfully, if there's a problem, it may crash very late in this time period and force you to start over.
 
+ ## Alignment:
+
+# Kallisto:
+
+ ## Index:
+
+ ## Pseudoalignment:
+
+Bash script kallisto_quant.sh:
+
+    #!/bin/bash   
+    for i in {1..30};
+    do
+
+    mkdir sample${i}-quant
+
+    kallisto quant -t 12 -i Homo_sapiens.GRCh38.88.cdna.kallisto.idx -o sample${i}-quant 
+    ../data/sample_${i}/sample_${i}_1.fasta ../data/sample_${i}/sample_${i}_2.fasta
+
+    done
+
