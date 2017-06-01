@@ -38,13 +38,14 @@ There's an [interesting history to these tools](https://liorpachter.wordpress.co
 Importantly, these are not true 'alignment' tools (because they don't identify/report genomic coordinates), but rather highly-efficient transcript quantification tools.
 
  ## Kallisto
+[No overly-elaborate anagram](https://pachterlab.github.io/kallisto/about)
 
  ### Installation:
     wget https://github.com/pachterlab/kallisto/releases/download/v0.43.1/kallisto_linux-v0.43.1.tar.gz
     tar xvzf kallisto_linux-v0.43.1.tar.gz
  
  ## Salmon
-
+[For this one either](https://combine-lab.github.io/salmon/)
  ### Installation:
     wget https://github.com/COMBINE-lab/salmon/releases/download/v0.8.2/Salmon-0.8.2_linux_x86_64.tar.gz
     tar xvzf Salmon-0.8.2_linux_x86_64.tar.gz
