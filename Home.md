@@ -6,7 +6,18 @@ Obi Griffith has provided an excellent resource into the use of AWS: setting up 
 
 This tutorial is a roadmap to launching a simple benchmarking instance that can be used to compare performance of novel alignment tools with established ones on a popular, synthetic dataset.
 
-## What You Will Need:
+# Table of Contents
+   ## 1.  Introduction and Resources
+   ## 2.  Preparing an EC2 Instance
+      ### i.  Launching the Instance
+     ### ii.  Reference Genome
+    ### iii.  Data for Benchmarking
+    ###  iv.  Common Alignment Tools
+   ## 3.  Running the Alignment
+   ## 4.  Comparing the Output
+
+
+## What you will need:
 
 -An AWS account
 
