@@ -24,3 +24,5 @@ An AWS account
 [An SSH client such as PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
 [An FTP client such as WinSCP](https://winscp.net/eng/download.php) (optional but useful)
+
+A credit card with enough money to buy a small coffee
