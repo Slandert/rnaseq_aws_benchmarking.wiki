@@ -1,4 +1,6 @@
  # STAR 
+    Spliced Transcripts Alignment to a Reference © Alexander Dobin, 2009-2016 https://www.ncbi.nlm.nih.gov/pubmed/23104886
+
 
  ## Installation:
     sudo apt-get update
