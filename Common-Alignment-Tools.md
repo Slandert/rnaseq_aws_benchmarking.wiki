@@ -14,3 +14,15 @@
 
     make
     export PATH=$PATH:~/STAR-2.5.3a/source
+
+ # Kallisto
+
+ ## Installation:
+    wget https://github.com/pachterlab/kallisto/releases/download/v0.43.1/kallisto_linux-v0.43.1.tar.gz
+    tar xvzf kallisto_linux-v0.43.1.tar.gz
+ 
+ # Salmon
+
+ ## Installation:
+    wget https://github.com/COMBINE-lab/salmon/releases/download/v0.8.2/Salmon-0.8.2_linux_x86_64.tar.gz
+    tar xvzf Salmon-0.8.2_linux_x86_64.tar.gz
