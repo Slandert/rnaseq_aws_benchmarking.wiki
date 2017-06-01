@@ -1,6 +1,7 @@
  ## STAR 
-   Spliced Transcripts Alignment to a Reference © Alexander Dobin, 2009-2016 https://www.ncbi.nlm.nih.gov/pubmed/23104886
+  [Spliced Transcripts Alignment to a Reference](https://www.ncbi.nlm.nih.gov/pubmed/23104886)
 
+  STAR is a popular, highly-accurate aligner that uses a seed search, clustering, and stitching algorithm.  It is faster than many other aligners, but requires a high amount of memory (~30 GB for a human genome) and storage space.
 
  ### Installation:
     sudo apt-get update
@@ -16,6 +17,12 @@
 
     make
     export PATH=$PATH:~/STAR-2.5.3a/source
+
+# Pseudoalignment/Lightweight alignment Tools
+
+There's an [interesting history to these tools](https://liorpachter.wordpress.com/2015/05/10/near-optimal-rna-seq-quantification-with-kallisto/), but the short of it is that by eschewing approximate alignment of full reads for exact alignment of constituent k-mers, they make surprisingly-small compromises in accuracy for blindingly fast increases in speed.
+
+Importantly, these are not true 'alignment' tools (because they don't identify/report genomic coordinates), but rather highly-efficient transcript quantification tools.
 
  ## Kallisto
 
