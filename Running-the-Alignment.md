@@ -42,3 +42,8 @@ Bash script kallisto_quant.sh:
 
     done
 
+Parameters:
+-t : Threads to use.
+-i : Kallisto index.
+-o : Output address.
+
