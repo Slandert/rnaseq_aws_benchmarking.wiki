@@ -18,6 +18,19 @@
     make
     export PATH=$PATH:~/STAR-2.5.3a/source
 
+## RSEM
+   [RNA-Seq by Expectation-Maximization](https://deweylab.github.io/RSEM/)
+
+   RSEM can be used to quantify transcripts/genes from alignment files produced by STAR or other aligners.
+
+### Installation:
+    wget https://github.com/deweylab/RSEM/archive/v1.3.0.tar.gz
+    tar -xzf v1.3.0.tar.gz    
+    cd RSEM-1.3.0/
+    make
+    export PATH=$PATH:~/RSEM-1.3.0
+
+
 # Pseudoalignment/Lightweight alignment Tools
 
 There's an [interesting history to these tools](https://liorpachter.wordpress.com/2015/05/10/near-optimal-rna-seq-quantification-with-kallisto/), but the short of it is that by eschewing approximate alignment of full reads for exact alignment of constituent k-mers, they make surprisingly-small compromises in accuracy for blindingly fast increases in speed.
