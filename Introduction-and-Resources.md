@@ -1,13 +1,13 @@
 Informatics for RNA-seq: A web resource for analysis on the cloud (https://github.com/griffithlab/rnaseq_tutorial/wiki)
 
-A detailed tutorial for setting up an AWS account and running common RNA-seq analyses.
+   A detailed tutorial for setting up an AWS account and running common RNA-seq analyses.
 
 A benchmark for RNA-seq quantification pipelines (https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0940-1)
 
 What the FPKM? A review of RNA-Seq expression units (https://haroldpimentel.wordpress.com/2014/05/08/what-the-fpkm-a-review-rna-seq-expression-units/)
 
-     Concise explanation for the differences in using as units counts, FPKM/RPKM, and TPM.
+   Concise explanation for the differences in using as units counts, FPKM/RPKM, and TPM.
 
 MCB112: Biological Data Analysis (Fall 2016) Class I (http://mcb112.org/w01/w01-lecture.html)
 
-     Interesting stats for RNA biology and sequencing.
+   Interesting stats for RNA biology and sequencing.
