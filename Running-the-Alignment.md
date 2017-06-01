@@ -15,3 +15,6 @@ Parameters:
 --genomeFastaFiles: directory of the combined .fa file created earlier.  
 --sjdbGTFfile: address of the matching, gunzipped gtf file  
 --sjdbOverhang: The maximum acceptable overhang for spliced reads.  
+
+This command took 2 hours for my instance to run.  Delightfully, if there's a problem, it may crash very late in this time period and force you to start over.
+
