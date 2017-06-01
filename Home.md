@@ -13,7 +13,7 @@ This tutorial is a roadmap to launching a simple benchmarking instance that can 
        ii.  Reference Genome
       iii.  Data for Benchmarking
 [Common Alignment Tools](https://github.com/Slandert/rnaseq_aws_benchmarking/wiki/Common-Alignment-Tools)
-   ## 3.  Running the Alignment
+   ## 3.  [Running the Alignment](https://github.com/Slandert/rnaseq_aws_benchmarking/wiki/Running-the-Alignment)
    ## 4.  Comparing the Output
 
 
