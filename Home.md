@@ -7,7 +7,7 @@ Obi Griffith has provided an excellent resource into the use of AWS: setting up 
 This tutorial is a roadmap to launching a simple benchmarking instance that can be used to compare performance of novel alignment tools with established ones on a popular, synthetic dataset.
 
 # Table of Contents
-##    1.  [Introduction and Resources] (https://github.com/Slandert/rnaseq_aws_benchmarking/wiki/Introduction-and-Resources)
+##    1.  [Introduction and Resources](https://github.com/Slandert/rnaseq_aws_benchmarking/wiki/Introduction-and-Resources)
 ##    2.  Preparing an EC2 Instance
         i.  Launching the Instance
        ii.  Reference Genome
