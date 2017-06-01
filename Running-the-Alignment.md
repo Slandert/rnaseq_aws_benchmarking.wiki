@@ -22,15 +22,17 @@ Parameters:
 This command took 2 hours for my instance to run.  Delightfully, if there's a problem, it may crash very late in this time period and force you to start over.
 
  ## Alignment:
-Bash script STAR_align_reads.sh:  
-    #!/bin/bash 
-    for i in {13..30};
-    do
-    cd sample_${i}
-    STAR --genomeDir ../../star-index/ --readFilesIn sample_${i}_1.fasta sample_${i}_2.fasta --runThreadN 12 --quantMode 
-    TranscriptomeSAM
-    cd ..
-    done
+Bash script STAR_align_reads.sh:
+  
+    #!/bin/bash   
+    for i in {13..30};  
+    do  
+    cd sample_${i}  
+    STAR --genomeDir ../../star-index/ --readFilesIn sample_${i}_1.fasta sample_${i}_2.fasta --runThreadN 12 --quantMode   
+    TranscriptomeSAM  
+    cd ..  
+    done  
+
 Parameters:  
 --genomeDir : Index directory.  
 --readFilesIn : Address of paired fasta files (paired-end).  
