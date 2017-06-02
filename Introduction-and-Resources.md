@@ -1,6 +1,9 @@
  # Background
 
  # Workflow
+![](http://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs13059-016-0881-8/MediaObjects/13059_2016_881_Fig1_HTML.gif)
+
+
  ## Pre-analysis
 1. Study design/Sample acquisition  
 2. Sequencing  
