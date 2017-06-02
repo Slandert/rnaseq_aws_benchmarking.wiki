@@ -5,9 +5,9 @@ This figure offers a good general overview of the critical steps and options to 
 ![](http://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs13059-016-0881-8/MediaObjects/13059_2016_881_Fig1_HTML.gif)
 From [A survey of best practices for RNA-seq data analysis](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)
 
- ## For this project:
+ ## For this project:  
 
-
+ ## Resources:
 [Informatics for RNA-seq: A web resource for analysis on the cloud](https://github.com/griffithlab/rnaseq_tutorial/wiki)
 
    A detailed tutorial for setting up an AWS account and running common RNA-seq analyses.
