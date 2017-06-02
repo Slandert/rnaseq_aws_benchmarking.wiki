@@ -2,6 +2,8 @@
 
    A detailed tutorial for setting up an AWS account and running common RNA-seq analyses.
 
+[A survey of best practices for RNA-seq data analysis](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)
+
 [A benchmark for RNA-seq quantification pipelines](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0940-1)
 
 [What the FPKM? A review of RNA-Seq expression units](https://haroldpimentel.wordpress.com/2014/05/08/what-the-fpkm-a-review-rna-seq-expression-units/)
