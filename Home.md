@@ -14,7 +14,7 @@ This tutorial is a roadmap to launching a simple benchmarking instance that can 
 [Data for Benchmarking](https://github.com/Slandert/rnaseq_aws_benchmarking/wiki/Data-for-Benchmarking)  
 [Common Alignment Tools](https://github.com/Slandert/rnaseq_aws_benchmarking/wiki/Common-Alignment-Tools)  
    ## 3.  [Running the Alignment](https://github.com/Slandert/rnaseq_aws_benchmarking/wiki/Running-the-Alignment)
-   ## 4.  Comparing the Output
+   ## 4.  [Comparing the Output](https://github.com/Slandert/rnaseq_aws_benchmarking/wiki/Comparing-the-Output)
 
 
 ## What you will need:
