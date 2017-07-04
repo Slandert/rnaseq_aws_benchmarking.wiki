@@ -6,7 +6,7 @@ Fasta files for this can be obtained from either NCBI or Ensembl.  It is importa
 
     cd ~
     mkdir genome
-    chdir genome
+    cd genome
 
     wget ftp://ftp.ensembl.org/pub/release-88/fasta/homo_sapiens/dna/Homo_sapiens.GRCh38.dna.chromosome.{1..22}.fa.gz
     wget ftp://ftp.ensembl.org/pub/release-88/fasta/homo_sapiens/dna/Homo_sapiens.GRCh38.dna.chromosome.{MT,X,Y}.fa.gz
