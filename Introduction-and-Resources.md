@@ -26,3 +26,5 @@ What would be poor/risky practice in any experiment is disastrous in RNA-seq.  I
 [MCB112: Biological Data Analysis (Fall 2016) Class I](http://mcb112.org/w01/w01-lecture.html)
 
    Interesting stats for RNA biology and sequencing.
+
+[The Leek group guide to genomics papers](https://github.com/jtleek/genomicspapers)
