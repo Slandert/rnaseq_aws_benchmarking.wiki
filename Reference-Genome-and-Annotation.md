@@ -18,7 +18,7 @@ A GTF file can be used to provide annotation for the index (or later conversion 
     
     cd ~
     mkdir gtf
-    chdir gtf
+    cd gtf
 
     wget ftp://ftp.ensembl.org/pub/release-88/gtf/homo_sapiens/Homo_sapiens.GRCh38.88.gtf.gz
     gunzip Homo_sapiens.GRCh38.88.gtf.gz
