@@ -18,6 +18,9 @@
     make
     export PATH=$PATH:~/STAR-2.5.3a/source
 
+## HISAT2
+   [graph-based alignment of next generation sequencing reads to a population of genomes](https://ccb.jhu.edu/software/hisat2/index.shtml)
+
 ## RSEM
    [RNA-Seq by Expectation-Maximization](https://deweylab.github.io/RSEM/)
 
