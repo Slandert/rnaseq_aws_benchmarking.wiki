@@ -20,6 +20,9 @@
 
 ## HISAT2
    [graph-based alignment of next generation sequencing reads to a population of genomes](https://ccb.jhu.edu/software/hisat2/index.shtml)
+    
+    wget ftp://ftp.ccb.jhu.edu/pub/infphilo/hisat2/downloads/hisat2-2.1.0-Linux_x86_64.zip
+    unzip hisat2-2.1.0-Linux_x86_64.zip
 
 ## RSEM
    [RNA-Seq by Expectation-Maximization](https://deweylab.github.io/RSEM/)
