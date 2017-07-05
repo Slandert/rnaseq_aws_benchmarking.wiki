@@ -21,6 +21,9 @@
 ## HISAT2
    [graph-based alignment of next generation sequencing reads to a population of genomes](https://ccb.jhu.edu/software/hisat2/index.shtml)
     
+  HISAT2 is a splice-aware aligner developed by the same group as Tophat2 that provides the same functionality, better 
+  (according the authors).
+
     wget ftp://ftp.ccb.jhu.edu/pub/infphilo/hisat2/downloads/hisat2-2.1.0-Linux_x86_64.zip
     unzip hisat2-2.1.0-Linux_x86_64.zip
 
